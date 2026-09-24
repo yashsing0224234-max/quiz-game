@@ -1,17 +1,24 @@
 # quiz-game
 
-A simple quiz game built with HTML, CSS, and JavaScript.
+A lightweight browser quiz built with **HTML, CSS, and JavaScript**.
 
-Files included:
-- `index.html` — main page
+## features
+
+- interactive multiple-choice questions
+- score tracking
+- responsive browser UI
+- simple client-side quiz logic
+
+## files
+
+- `index.html` — page structure
+- `style.css` — styling
 - `script.js` — quiz logic
-- `style.css` — styles
 
-Usage
-1. Open `index.html` in your browser.
+## run locally
 
-Contributing
-- Feel free to open issues or submit pull requests.
+Clone the repository and open `index.html` in a browser.
 
-License
-- MIT (add your preferred license)
+## author
+
+**Yash Kumar Singh**
