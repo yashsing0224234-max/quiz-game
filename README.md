@@ -2,6 +2,8 @@
 
 A lightweight browser quiz built with **HTML, CSS, and JavaScript**.
 
+**[Play the live quiz](https://yash-quiz-game.vercel.app/)**
+
 ## features
 
 - interactive multiple-choice questions
