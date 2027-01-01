@@ -1,26 +1,24 @@
-# quiz-game
+# Quiz Game
 
-A lightweight browser quiz built with **HTML, CSS, and JavaScript**.
+**Live demo:** https://yash-quiz-game.vercel.app/
 
-**[Play the live quiz](https://yash-quiz-game.vercel.app/)**
+A small browser quiz built with plain HTML, CSS and JavaScript.
 
-## features
+## Features
 
-- interactive multiple-choice questions
-- score tracking
-- responsive browser UI
-- simple client-side quiz logic
+- 5 multiple-choice general-knowledge questions stored in `script.js`
+- Start screen, quiz screen and results screen
+- Live score and question counter
+- Progress bar
+- Correct and incorrect answers are highlighted after each choice
+- A result message based on the final score, and a restart button
 
-## files
+## Files
 
-- `index.html` — page structure
-- `style.css` — styling
-- `script.js` — quiz logic
+- `index.html`: page structure
+- `style.css`: styling
+- `script.js`: questions and quiz logic
 
-## run locally
+## Run locally
 
-Clone the repository and open `index.html` in a browser.
-
-## author
-
-**Yash Kumar Singh**
+Clone the repo and open `index.html` in a browser.
